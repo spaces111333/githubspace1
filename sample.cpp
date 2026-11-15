@@ -14,6 +14,14 @@ int main() {
             cin >> score[a][b];
         }
     }
+    cout <<endl;;
+    
+        for (int a = 0; a < i; a++) {
+        // Loop through all 5 exam scores per student
+        for (int b = 0; b < 5; b++) {
+            cout<< score[a][b];
+        }
+    }
 
     return 0;
 }
