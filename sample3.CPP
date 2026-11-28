@@ -13,7 +13,7 @@ int main()
    fi1.open(R"(i am.txt)");
    fi1 >> a >> b;
    cout << a <<endl << b;
-   fi1.close();
+   fi1.close(); 
 
 
 } 
