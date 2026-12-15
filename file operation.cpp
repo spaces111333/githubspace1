@@ -4,7 +4,7 @@ using namespace std;
 int main()
 {
     ifstream fi(R"(D:\PROGRAMMING\vs codes\hellow.txt)");
-    int c = 1; 
+    int c = 0; 
     char j;
     if(!fi)
     {
@@ -13,7 +13,7 @@ int main()
 
     while(fi.get(j))
     {
-        if(j == ' ')
+     
           c ++;
     }
     fi.close();
